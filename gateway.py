@@ -55,9 +55,11 @@ def al_recibir(cliente, datos, mensaje):
 
 def principal():
     print('GPE S7 - gateway de las lavadoras L1, L2, L3', flush=True)
+    import getpass
+    salida.username_pw_set("lavadoras", getpass.getpass("Clave MQTT: "))
     salida.connect('127.0.0.1', 1883, keepalive=60)
     salida.loop_start()
-    entrada = mqtt.Client(client_id='gpe-s7-grupo1-gateway')
+    entrada = mqtt.Client(client_id='gpe-s7-jimenez-gw-20261214')
     entrada.on_connect = al_conectar
     entrada.on_message = al_recibir
     entrada.connect(ENTRADA, 1883, keepalive=45)
