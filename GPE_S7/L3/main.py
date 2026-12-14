@@ -158,7 +158,7 @@ def ejecutar():
 # Reconexiones con retroceso exponencial y jitter
 intento = 0
 
-print("GPE S7 - Lavadora L2 - Marjorie")
+print("GPE S7 - Lavadora L3 - Fabian")
 
 while True:
     try:
