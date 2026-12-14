@@ -41,7 +41,7 @@ cliente = None
 
 
 # Prueba de reconexion GPE S7
-fallos_pendientes = 4
+fallos_pendientes = 0
 USAR_ALEATORIEDAD = True
 
 
